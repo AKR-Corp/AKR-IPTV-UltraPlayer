@@ -10,7 +10,7 @@
 ![Platform](https://img.shields.io/badge/plateformes-Windows%20%7C%20macOS%20%7C%20iOS%20%7C%20iPadOS%20%7C%20tvOS%20%7C%20visionOS-blue)
 ![Licence](https://img.shields.io/badge/licence-propriétaire-red)
 [![Site officiel](https://img.shields.io/badge/site-corp.akra13.fr-6e40c9)](https://corp.akra13.fr/softs/IPTVUltraPlayer/fr/)
-[![App Store](https://img.shields.io/badge/App%20Store-bientôt-8e8e93?logo=apple&logoColor=white)](https://corp.akra13.fr/softs/IPTVUltraPlayerApple/fr/)
+[![App Store](https://img.shields.io/badge/App%20Store-disponible-0d96f6?logo=apple&logoColor=white)](https://apps.apple.com/app/akr-iptv-ultraplayer/id6834097918)
 
 </div>
 
@@ -59,9 +59,11 @@ Logiciel dédié
 <td width="50%" align="center" valign="top">
 <div align="center">
 <h3> Sur l'App Store</h3>
-⏳ <b>Bientôt disponible sur l'App Store</b>
+<a href="https://apps.apple.com/app/akr-iptv-ultraplayer/id6834097918">👉 <b>Télécharger sur l'App Store</b></a>
 <br><br>
-💻 macOS · 📱 iOS · 📲 iPadOS · 📺 tvOS · 🥽 visionOS
+📺 tvOS · 🥽 visionOS
+<br>
+Bientôt : 💻 macOS · 📱 iOS · 📲 iPadOS
 </div>
 </td>
 </tr>
