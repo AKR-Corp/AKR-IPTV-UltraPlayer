@@ -9,7 +9,7 @@
 ![Version](https://img.shields.io/github/v/release/AKR-Corp/AKR-IPTV-UltraPlayer?label=version&include_prereleases&color=orange)
 ![Platform](https://img.shields.io/badge/plateformes-Windows%20%7C%20macOS%20%7C%20iOS%20%7C%20iPadOS%20%7C%20tvOS%20%7C%20visionOS-blue)
 ![Licence](https://img.shields.io/badge/licence-propriétaire-red)
-[![Site officiel](https://img.shields.io/badge/site-corp.akra13.fr-6e40c9)](https://corp.akra13.fr/softs/IPTVUltraPlayer/fr/)
+[![Site officiel](https://img.shields.io/badge/site-corp.akra13.fr-6e40c9)](https://corp.akra13.fr/produits/iptv-ultraplayer/)
 [![App Store](https://img.shields.io/badge/App%20Store-disponible-0d96f6?logo=apple&logoColor=white)](https://apps.apple.com/app/akr-iptv-ultraplayer/id6834097918)
 
 </div>
@@ -73,7 +73,7 @@ Bientôt : 💻 macOS · 📱 iOS · 📲 iPadOS
 <div align="center">
 
 Retrouvez toutes les informations, captures d'écran et le détail des fonctionnalités sur la page officielle du logiciel :
-**[corp.akra13.fr/softs/IPTVUltraPlayer](https://corp.akra13.fr/softs/IPTVUltraPlayer/fr/)**
+**[corp.akra13.fr/produits/iptv-ultraplayer/](https://corp.akra13.fr/produits/iptv-ultraplayer/)**
 
 </div>
 
