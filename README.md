@@ -6,8 +6,8 @@
 
 **Vos chaînes, vos films et vos séries dans un lecteur IPTV élégant, sur tous vos écrans.**
 
-![Version](https://img.shields.io/github/v/release/AKR-Corp/AKR-IPTV-UltraPlayer?label=version&include_prereleases&color=orange)
-![Platform](https://img.shields.io/badge/plateformes-Windows%20%7C%20macOS%20%7C%20iOS%20%7C%20iPadOS%20%7C%20tvOS%20%7C%20visionOS-blue)
+![Version](https://img.shields.io/github/v/release/AKR-Corp/AKR-IPTV-UltraPlayer?label=version&include_prereleases&sort=semver&color=orange)
+![Platform](https://img.shields.io/badge/plateformes-Windows%20%7C%20Linux%20%7C%20macOS%20%7C%20iOS%20%7C%20iPadOS%20%7C%20tvOS%20%7C%20visionOS-blue)
 ![Licence](https://img.shields.io/badge/licence-propriétaire-red)
 [![Site officiel](https://img.shields.io/badge/site-corp.akra13.fr-6e40c9)](https://corp.akra13.fr/produits/iptv-ultraplayer/)
 [![App Store](https://img.shields.io/badge/App%20Store-disponible-0d96f6?logo=apple&logoColor=white)](https://apps.apple.com/app/akr-iptv-ultraplayer/id6834097918)
@@ -40,7 +40,7 @@ Il rend enfin lisible un catalogue de plusieurs centaines de milliers de titres 
 - **Personnalisation :** favoris, listes personnelles et huit thèmes.
 - **Contrôle parental :** contenu adulte masqué par défaut, verrouillage par code.
 - **Vie privée :** identifiants rangés dans le coffre sécurisé du système, aucune publicité, aucun traçage.
-- **Mises à jour automatiques :** restez à jour sans rien faire sur Windows.
+- **Mises à jour automatiques :** restez à jour sans rien faire sur Windows et Linux.
 - **UltraPlayer Premium (facultatif) :** synchronisation entre vos appareils, plusieurs sources, tous les thèmes et lecteur avancé.
 
 ## 📥 Téléchargement
@@ -48,7 +48,7 @@ Il rend enfin lisible un catalogue de plusieurs centaines de milliers de titres 
 <div align="center">
 <table>
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="33%" align="center" valign="top">
 <div align="center">
 <h3>🖥️ Sur Windows</h3>
 <a href="https://dl.akra13.fr/AKRIPTVUltraPlayer">👉 <b>Télécharger AKR IPTV UltraPlayer</b></a>
@@ -56,7 +56,15 @@ Il rend enfin lisible un catalogue de plusieurs centaines de milliers de titres 
 Logiciel dédié
 </div>
 </td>
-<td width="50%" align="center" valign="top">
+<td width="33%" align="center" valign="top">
+<div align="center">
+<h3>🐧 Sur Linux</h3>
+<a href="#-installer-sous-linux">👉 <b>Installer en une commande</b></a>
+<br><br>
+ou paquet <a href="https://dl.akra13.fr/IPTVUltraPlayerLinuxDeb"><b>deb</b></a> · <a href="https://dl.akra13.fr/IPTVUltraPlayerLinuxRpm"><b>rpm</b></a> · <a href="https://dl.akra13.fr/IPTVUltraPlayerLinuxAppImage"><b>AppImage</b></a>
+</div>
+</td>
+<td width="33%" align="center" valign="top">
 <div align="center">
 <h3> Sur l'App Store</h3>
 <a href="https://apps.apple.com/app/akr-iptv-ultraplayer/id6834097918">👉 <b>Télécharger sur l'App Store</b></a>
@@ -76,6 +84,22 @@ Retrouvez toutes les informations, captures d'écran et le détail des fonctionn
 **[corp.akra13.fr/produits/iptv-ultraplayer/](https://corp.akra13.fr/produits/iptv-ultraplayer/)**
 
 </div>
+
+## 🐧 Installer sous Linux
+
+Copiez cette commande dans un terminal. Elle choisit le paquet adapté à votre distribution (deb, rpm ou AppImage), vérifie son empreinte avant de l'installer (votre mot de passe peut être demandé une fois) puis ajoute AKR IPTV UltraPlayer à votre menu d'applications :
+
+```bash
+curl -fsSL https://dl.akra13.fr/IPTVUltraPlayerLinux | bash
+```
+
+| Distribution | Installation |
+|---|---|
+| Ubuntu, Debian, Linux Mint et dérivées | paquet deb |
+| Fedora, openSUSE | paquet rpm |
+| Autres distributions, systèmes en lecture seule (SteamOS, Silverblue, Bazzite…) | AppImage, dans votre dossier personnel |
+
+Processeur x86_64 requis ; Ubuntu 22.04, Debian 12 ou plus récent. Les mises à jour s'installent ensuite depuis l'application.
 
 ## ℹ️ À propos d'AKR Corp
 
